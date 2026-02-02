@@ -1,0 +1,27 @@
+# Python
+venv/
+.venv/
+*.pyc
+__pycache__/
+*.egg-info/
+.pytest_cache/
+
+# Environment variables (credentials)
+.env
+
+# Temporary files
+*.log
+*.tmp
+browse_page.html
+extractants_list.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
