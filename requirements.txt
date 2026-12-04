@@ -10,6 +10,6 @@ rich==13.7.0  # For pretty console output
 
 # Development
 pytest==7.4.4
-black==24.1.1
+black==26.10.1
 ruff==0.1.15
 mypy==1.8.0
